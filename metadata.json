@@ -1,0 +1,6 @@
+{
+  "name": "Lançamento de Smartphone",
+  "description": "Uma landing page interativa e luxuosa para o lançamento de um smartphone revolucionário com escolha de cores, simulador de pré-venda e comparador de especificações.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
